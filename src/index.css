@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@300;400;600;700&display=swap");
+
+@import "tailwindcss";
+
+body {
+    margin: 0;
+    font-family: "Source Sans 3", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+    :root {
+        --background: 0 0% 100%;
+        --foreground: 210 40% 18%;
+        --card: 0 0% 100%;
+        --card-foreground: 210 40% 18%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 210 40% 18%;
+        --primary: 210 44% 28%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 199 42% 79%;
+        --secondary-foreground: 210 40% 18%;
+        --muted: 199 42% 92%;
+        --muted-foreground: 210 22% 34%;
+        --accent: 199 42% 92%;
+        --accent-foreground: 210 40% 18%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 210 18% 84%;
+        --input: 210 18% 84%;
+        --ring: 210 44% 28%;
+        --chart-1: 200 52% 54%;
+        --chart-2: 200 44% 42%;
+        --chart-3: 200 38% 30%;
+        --chart-4: 190 42% 66%;
+        --chart-5: 190 32% 76%;
+        --radius: 0.75rem;
+        --blue-dark: #264b6b;
+        --blue-mid: #5a99b3;
+        --blue-light: #a4ccda;
+        --blue-very-light: #e4f8fa;
+    }
+    body {
+        body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+};
+    }
